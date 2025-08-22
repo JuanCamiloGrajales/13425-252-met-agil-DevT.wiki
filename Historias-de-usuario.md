@@ -1,4 +1,4 @@
-## Historias de usuario ejercicio
+## Historias de usuario Ejercicio
 
 |ID|Historia de usuario|Criterios de aceptación|
 |-|-|-|
